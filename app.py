@@ -27,11 +27,19 @@ NUM_COLS = ["EXT_SOURCE_1", "EXT_SOURCE_2", "EXT_SOURCE_3", "AGE_YEARS", "YEARS_
 
 # ------------------------------------------------------------------ data helpers
 @st.cache_data(show_spinner="Loading data ...")
-def load_csv(source, key):
-    df = pd.read_csv(source)
-    for c in df.select_dtypes("float64").columns:
-        df[c] = df[c].astype("float32")
-    return df
+def load_csv(source, key, sample_frac=1.0):
+    """Read a (possibly gzip-compressed) CSV from a path or an uploaded file. Uploaded files have no name, so gzip is detected from its first two bytes."""
+    comp = "infer"
+    if hasattr(source, "getvalue"):
+        comp = "gzip" if source.getvalue()[:2] == b"\x1f\x8b" else None
+    parts = []
+    for chunk in pd.read_csv(source, compression=comp, chunksize=50000):
+        if sample_frac < 1:
+            chunk = chunk.sample(frac=sample_frac, random_state=0)
+        for c in chunk.select_dtypes("float64").columns:
+            chunk[c] = chunk[c].astype("float32")
+        parts.append(chunk)
+    return pd.concat(parts, ignore_index=True)
 
 
 @st.cache_data
@@ -57,7 +65,7 @@ def get_dataset():
     up = st.sidebar.file_uploader("Cleaned CSV for the Data explorer (optional)", type=["csv", "gz"],
                                   help="Upload application_train_clean.csv.gz (created by Phase 1 of the notebook).")
     if up is not None:
-        return load_csv(up, up.name + str(up.size)), f"uploaded file ({up.name})"
+        return load_csv(up, up.name + str(up.size), 0.4), f"uploaded file ({up.name}) - random 40 % of the rows are used to keep the app fast"
     full = next((p for p in (ROOT / "data" / "processed" / "application_train_clean.csv.gz", ROOT / "application_train_clean.csv.gz") if p.exists()), None)
     if full is not None:
         return load_csv(str(full), "full"), "local cleaned dataset"
