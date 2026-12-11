@@ -53,13 +53,15 @@ def load_bundle():
 
 
 def get_dataset():
-    up = st.sidebar.file_uploader("Use my own cleaned CSV (optional)", type=["csv", "gz"])
+    """Cleaned data comes from an uploaded CSV, or from a local file if one sits next to the app. Returns (None, msg) if neither exists."""
+    up = st.sidebar.file_uploader("Cleaned CSV for the Data explorer (optional)", type=["csv", "gz"],
+                                  help="Upload application_train_clean.csv.gz (created by Phase 1 of the notebook).")
     if up is not None:
         return load_csv(up, up.name + str(up.size)), f"uploaded file ({up.name})"
     full = next((p for p in (ROOT / "data" / "processed" / "application_train_clean.csv.gz", ROOT / "application_train_clean.csv.gz") if p.exists()), None)
     if full is not None:
-        return load_csv(str(full), "full"), "full cleaned dataset"
-    return load_csv(str(ASSETS / "sample_clean.csv.gz"), "sample"), "20,000-row stratified sample of the cleaned dataset"
+        return load_csv(str(full), "full"), "local cleaned dataset"
+    return None, "no data loaded - upload the cleaned CSV in the sidebar to use the Data explorer"
 
 
 # ------------------------------------------------------------------ sections
@@ -69,9 +71,13 @@ def overview():
     R = load_table("model_metrics_full.csv")
     df, src = get_dataset()
     c = st.columns(4)
-    c[0].metric("Applicants in data source", f"{len(df):,}")
-    if "TARGET" in df:
-        c[1].metric("Default rate (TARGET = 1)", f"{100 * df['TARGET'].mean():.2f} %")
+    if df is not None:
+        c[0].metric("Applicants in data source", f"{len(df):,}")
+        if "TARGET" in df:
+            c[1].metric("Default rate (TARGET = 1)", f"{100 * df['TARGET'].mean():.2f} %")
+    else:
+        c[0].metric("Applications (training file)", "307,511")
+        c[1].metric("Default rate (TARGET = 1)", "8.07 %")
     if R is not None:
         b = R.loc[R.test_auc.idxmax()]
         c[2].metric("Best model (test ROC-AUC)", f"{b.test_auc:.4f}", SHORT.get(b.key, b.key), delta_color="off")
@@ -97,6 +103,9 @@ def explorer():
     st.header("Data explorer")
     df, src = get_dataset()
     st.caption(f"Data source: {src}")
+    if df is None:
+        st.info("Upload the cleaned dataset (application_train_clean.csv.gz) in the sidebar to explore it here. The other sections work without it.")
+        return
     with st.expander("Filters", expanded=True):
         f = st.columns(5)
         m = pd.Series(True, index=df.index)
