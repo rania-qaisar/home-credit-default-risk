@@ -1,0 +1,13 @@
+,business meaning,single-feature AUC (train),% NaN
+CREDIT_INCOME_RATIO,AMT_CREDIT / AMT_INCOME_TOTAL - loan size relative to earning power,0.5,0.0
+ANNUITY_INCOME_RATIO,AMT_ANNUITY / AMT_INCOME_TOTAL - debt-service burden (DTI proxy),0.521,0.0
+CREDIT_TERM,AMT_ANNUITY / AMT_CREDIT - monthly repayment rate (inverse of loan term),0.531,0.0
+CREDIT_GOODS_RATIO,AMT_CREDIT / AMT_GOODS_PRICE - loan-to-value (financing beyond the goods price),0.571,0.1
+EMPLOYED_AGE_RATIO,DAYS_EMPLOYED / DAYS_BIRTH - share of life spent in current job (stability),0.431,17.9
+INCOME_PER_PERSON,AMT_INCOME_TOTAL / CNT_FAM_MEMBERS - per-capita household income,0.482,0.0
+CHILDREN_RATIO,CNT_CHILDREN / CNT_FAM_MEMBERS - dependency load,0.517,0.0
+EXT_SOURCE_MEAN,mean of the 3 external credit scores - consolidated bureau-style score,0.285,0.1
+EXT_SOURCE_MIN,min of the 3 external scores - worst-case signal,0.311,0.1
+EXT_SOURCE_2X3,EXT_SOURCE_2 * EXT_SOURCE_3 - joint strength of the two best-populated external scores,0.285,20.0
+LOG_AMT_INCOME,log1p(AMT_INCOME_TOTAL) - de-skewed for linear / distance models,0.478,0.0
+LOG_AMT_CREDIT,log1p(AMT_CREDIT) - de-skewed for linear / distance models,0.481,0.0

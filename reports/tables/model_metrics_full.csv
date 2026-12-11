@@ -1,0 +1,7 @@
+key,Model,test_auc,test_pr_auc,thr_tuned,P@0.5,R@0.5,F1@0.5,P@tuned,R@tuned,F1@tuned,log_loss,brier,cv_auc_mean,cv_auc_std,cv_rows,val_auc
+lr_vanilla,"Logistic Regression - vanilla (C=1e6, no class weights)",0.7531,0.2391,0.153,0.595,0.013,0.025,0.238,0.404,0.3,0.2475,0.0681,0.74588,0.01164,60000,0.75108
+lr_l2,"Logistic Regression - L2/Ridge (tuned C, class_weight=balanced)",0.7526,0.2378,0.668,0.162,0.691,0.262,0.24,0.4,0.3,0.5914,0.2028,0.74673,0.01113,60000,0.75162
+lr_l1,"Logistic Regression - L1/Lasso (tuned C, class_weight=balanced)",0.75431,0.23913,0.6652,0.16247,0.69012,0.26302,0.23639,0.41058,0.30004,0.59026,0.20221,0.74765,0.0107,60000,0.75334
+tree,"Decision Tree (max_depth=6, class_weight=balanced)",0.73111,0.20471,0.66576,0.1625,0.63373,0.25867,0.21838,0.40064,0.28268,0.60358,0.20786,0.71294,0.01373,60000,0.72747
+rf,"Random Forest (120 trees, depth 12, balanced_subsample)",0.75356,0.2369,0.5906,0.17286,0.63346,0.2716,0.22355,0.4659,0.30213,0.55379,0.18567,0.74193,0.01088,60000,0.75248
+hgb,"HistGradientBoosting (early stopping, class_weight=balanced)",0.76843,0.25569,0.66813,0.17416,0.6826,0.27751,0.25636,0.43287,0.32201,0.55672,0.18833,0.75046,0.011,60000,0.76799

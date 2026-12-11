@@ -1,0 +1,5 @@
+strategy,train_rows,ROC-AUC,PR-AUC,Precision@0.5,Recall@0.5,F1@0.5,fit_s
+none (raw 8% prevalence),215257,0.7504,0.2378,0.6786,0.0102,0.0201,9.6432
+class_weight='balanced',215257,0.7509,0.2378,0.1609,0.6909,0.2611,10.2819
+random under-sampling,34754,0.749,0.2355,0.1614,0.6753,0.2605,1.1294
+SMOTE over-sampling,395760,0.7414,0.2342,0.1604,0.6582,0.258,19.8854

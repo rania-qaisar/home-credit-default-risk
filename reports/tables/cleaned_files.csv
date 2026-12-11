@@ -1,0 +1,4 @@
+file,size_MB,rows,columns
+application_train_clean.csv.gz,39.7,307511,126
+application_train_clean_features.csv.gz,58.6,307511,136
+application_test_clean.csv.gz,6.3,48744,124

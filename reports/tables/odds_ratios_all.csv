@@ -1,0 +1,113 @@
+,coef,odds_ratio,unit,odds_ratio_shown
+EXT_SOURCE_1,-0.9822,0.3745,+1 scaled unit (1 IQR / 0-1 dummy),0.3745
+EXT_SOURCE_3,-0.493,0.6108,+1 scaled unit (1 IQR / 0-1 dummy),0.6108
+FLAG_DOCUMENT_13,-0.4586,0.6322,+1 scaled unit (1 IQR / 0-1 dummy),0.6322
+FLAG_DOCUMENT_16,-0.3602,0.6976,+1 scaled unit (1 IQR / 0-1 dummy),0.6976
+FLAG_DOCUMENT_18,-0.3438,0.7091,+1 scaled unit (1 IQR / 0-1 dummy),0.7091
+EXT_SOURCE_2,-0.3437,0.7091,+1 scaled unit (1 IQR / 0-1 dummy),0.7091
+CODE_GENDER_F,-0.3295,0.7193,+1 scaled unit (1 IQR / 0-1 dummy),0.7193
+AMT_GOODS_PRICE,-0.2769,0.7582,+1 scaled unit (1 IQR / 0-1 dummy),0.7582
+NAME_EDUCATION_TYPE_Higher education,-0.2688,0.7643,+1 scaled unit (1 IQR / 0-1 dummy),0.7643
+CREDIT_TERM,-0.2011,0.8178,+1 scaled unit (1 IQR / 0-1 dummy),0.8178
+NAME_EDUCATION_TYPE_Incomplete higher,-0.1752,0.8393,+1 scaled unit (1 IQR / 0-1 dummy),0.8393
+FLAG_DOCUMENT_14,-0.1644,0.8484,+1 scaled unit (1 IQR / 0-1 dummy),0.8484
+EXT_SOURCE_MEAN,-0.1575,0.8543,+1 scaled unit (1 IQR / 0-1 dummy),0.8543
+REG_REGION_NOT_LIVE_REGION,-0.15,0.8607,+1 scaled unit (1 IQR / 0-1 dummy),0.8607
+EXT_SOURCE_MIN,-0.1438,0.8661,+1 scaled unit (1 IQR / 0-1 dummy),0.8661
+NAME_FAMILY_STATUS_Married,-0.1413,0.8682,+1 scaled unit (1 IQR / 0-1 dummy),0.8682
+CREDIT_INCOME_RATIO,-0.1283,0.8796,+1 scaled unit (1 IQR / 0-1 dummy),0.8796
+NAME_INCOME_TYPE_State servant,-0.1148,0.8915,+1 scaled unit (1 IQR / 0-1 dummy),0.8915
+NAME_INCOME_TYPE_Pensioner,-0.1122,0.8939,+1 scaled unit (1 IQR / 0-1 dummy),0.8939
+FLAG_OWN_CAR_Y,-0.1063,0.8991,+1 scaled unit (1 IQR / 0-1 dummy),0.8991
+YEARS_EMPLOYED,-0.0985,0.9062,+1 scaled unit (1 IQR / 0-1 dummy),0.9062
+FLOORSMAX_MODE,-0.0949,0.9095,+1 scaled unit (1 IQR / 0-1 dummy),0.9095
+DAYS_ID_PUBLISH,-0.0916,0.9124,+1 scaled unit (1 IQR / 0-1 dummy),0.9124
+HOUSETYPE_MODE_Missing,-0.0831,0.9203,+1 scaled unit (1 IQR / 0-1 dummy),0.9203
+AMT_REQ_CREDIT_BUREAU_QRT,-0.0772,0.9257,+1 scaled unit (1 IQR / 0-1 dummy),0.9257
+REGION_RATING_CLIENT,-0.0716,0.9309,+1 scaled unit (1 IQR / 0-1 dummy),0.9309
+NAME_FAMILY_STATUS_Widow,-0.0671,0.9351,+1 scaled unit (1 IQR / 0-1 dummy),0.9351
+EMERGENCYSTATE_MODE_No,-0.0603,0.9415,+1 scaled unit (1 IQR / 0-1 dummy),0.9415
+WEEKDAY_APPR_PROCESS_START_SATURDAY,-0.0581,0.9436,+1 scaled unit (1 IQR / 0-1 dummy),0.9436
+FLAG_PHONE,-0.0566,0.945,+1 scaled unit (1 IQR / 0-1 dummy),0.945
+DAYS_LAST_PHONE_CHANGE,-0.0531,0.9483,+1 scaled unit (1 IQR / 0-1 dummy),0.9483
+WALLSMATERIAL_MODE_Panel,-0.0497,0.9515,+1 scaled unit (1 IQR / 0-1 dummy),0.9515
+WEEKDAY_APPR_PROCESS_START_SUNDAY,-0.0465,0.9546,+1 scaled unit (1 IQR / 0-1 dummy),0.9546
+FLAG_OWN_REALTY_N,-0.04,0.9608,+1 scaled unit (1 IQR / 0-1 dummy),0.9608
+WEEKDAY_APPR_PROCESS_START_MONDAY,-0.0386,0.9621,+1 scaled unit (1 IQR / 0-1 dummy),0.9621
+DAYS_REGISTRATION,-0.0377,0.963,+1 scaled unit (1 IQR / 0-1 dummy),0.963
+NAME_HOUSING_TYPE_House / apartment,-0.0372,0.9635,+1 scaled unit (1 IQR / 0-1 dummy),0.9635
+EMPLOYED_AGE_RATIO,-0.0354,0.9653,+1 scaled unit (1 IQR / 0-1 dummy),0.9653
+AMT_INCOME_TOTAL,-0.03,0.9704,+1 scaled unit (1 IQR / 0-1 dummy),0.9704
+NAME_HOUSING_TYPE_infrequent_sklearn,-0.0295,0.971,+1 scaled unit (1 IQR / 0-1 dummy),0.971
+REG_REGION_NOT_WORK_REGION,-0.0282,0.9721,+1 scaled unit (1 IQR / 0-1 dummy),0.9721
+WALLSMATERIAL_MODE_Block,-0.0212,0.979,+1 scaled unit (1 IQR / 0-1 dummy),0.979
+FLAG_DOCUMENT_11,-0.0197,0.9805,+1 scaled unit (1 IQR / 0-1 dummy),0.9805
+REG_CITY_NOT_WORK_CITY,-0.0185,0.9817,+1 scaled unit (1 IQR / 0-1 dummy),0.9817
+"NAME_TYPE_SUITE_Spouse, partner",-0.0161,0.984,+1 scaled unit (1 IQR / 0-1 dummy),0.984
+AMT_REQ_CREDIT_BUREAU_WEEK,-0.0156,0.9845,+1 scaled unit (1 IQR / 0-1 dummy),0.9845
+LIVE_REGION_NOT_WORK_REGION,-0.0135,0.9866,+1 scaled unit (1 IQR / 0-1 dummy),0.9866
+AGE_YEARS,-0.0121,0.988,+1 scaled unit (1 IQR / 0-1 dummy),0.988
+HOUR_APPR_PROCESS_START,-0.0117,0.9884,+1 scaled unit (1 IQR / 0-1 dummy),0.9884
+AMT_REQ_CREDIT_BUREAU_MON,-0.0083,0.9918,+1 scaled unit (1 IQR / 0-1 dummy),0.9918
+missingindicator_LIVINGAREA_AVG,-0.0042,0.9958,+1 scaled unit (1 IQR / 0-1 dummy),0.9958
+FLAG_EMAIL,-0.0039,0.9961,+1 scaled unit (1 IQR / 0-1 dummy),0.9961
+NAME_TYPE_SUITE_infrequent_sklearn,-0.0023,0.9977,+1 scaled unit (1 IQR / 0-1 dummy),0.9977
+missingindicator_LIVINGAREA_MEDI,-0.0014,0.9986,+1 scaled unit (1 IQR / 0-1 dummy),0.9986
+NONLIVINGAPARTMENTS_MODE_ISNA,-0.0012,0.9988,+1 scaled unit (1 IQR / 0-1 dummy),0.9988
+missingindicator_LIVINGAREA_MODE,-0.0011,0.9989,+1 scaled unit (1 IQR / 0-1 dummy),0.9989
+TOTALAREA_MODE,-0.0008,0.9992,+1 scaled unit (1 IQR / 0-1 dummy),0.9992
+NONLIVINGAPARTMENTS_AVG_ISNA,-0.0007,0.9993,+1 scaled unit (1 IQR / 0-1 dummy),0.9993
+YEARS_BEGINEXPLUATATION_AVG,-0.0002,0.9998,+1 scaled unit (1 IQR / 0-1 dummy),0.9998
+missingindicator_ENTRANCES_AVG,0.0001,1.0001,+1 scaled unit (1 IQR / 0-1 dummy),1.0001
+YEARS_BEGINEXPLUATATION_MEDI,0.0001,1.0001,+1 scaled unit (1 IQR / 0-1 dummy),1.0001
+missingindicator_NONLIVINGAREA_MEDI,0.0002,1.0002,+1 scaled unit (1 IQR / 0-1 dummy),1.0002
+YEARS_BUILD_MODE_ISNA,0.0003,1.0003,+1 scaled unit (1 IQR / 0-1 dummy),1.0003
+missingindicator_ENTRANCES_MEDI,0.0003,1.0003,+1 scaled unit (1 IQR / 0-1 dummy),1.0003
+missingindicator_NONLIVINGAREA_AVG,0.0007,1.0007,+1 scaled unit (1 IQR / 0-1 dummy),1.0007
+missingindicator_APARTMENTS_MEDI,0.0009,1.0009,+1 scaled unit (1 IQR / 0-1 dummy),1.0009
+missingindicator_APARTMENTS_MODE,0.0014,1.0014,+1 scaled unit (1 IQR / 0-1 dummy),1.0014
+NAME_FAMILY_STATUS_Single / not married,0.0038,1.0038,+1 scaled unit (1 IQR / 0-1 dummy),1.0038
+CHILDREN_RATIO,0.005,1.005,+1 scaled unit (1 IQR / 0-1 dummy),1.005
+OBS_30_CNT_SOCIAL_CIRCLE,0.0079,1.0079,+1 scaled unit (1 IQR / 0-1 dummy),1.0079
+missingindicator_NONLIVINGAREA_MODE,0.01,1.01,+1 scaled unit (1 IQR / 0-1 dummy),1.01
+missingindicator_ENTRANCES_MODE,0.0101,1.0101,+1 scaled unit (1 IQR / 0-1 dummy),1.0101
+CNT_FAM_MEMBERS,0.0116,1.0116,+1 scaled unit (1 IQR / 0-1 dummy),1.0116
+missingindicator_AMT_REQ_CREDIT_BUREAU_QRT,0.0171,1.0173,+1 scaled unit (1 IQR / 0-1 dummy),1.0173
+missingindicator_EXT_SOURCE_2X3,0.0192,1.0194,+1 scaled unit (1 IQR / 0-1 dummy),1.0194
+YEARS_BUILD_MEDI_ISNA,0.0192,1.0194,+1 scaled unit (1 IQR / 0-1 dummy),1.0194
+WEEKDAY_APPR_PROCESS_START_WEDNESDAY,0.0206,1.0208,+1 scaled unit (1 IQR / 0-1 dummy),1.0208
+YEARS_BUILD_AVG_ISNA,0.0211,1.0214,+1 scaled unit (1 IQR / 0-1 dummy),1.0214
+NAME_TYPE_SUITE_Unaccompanied,0.0214,1.0216,+1 scaled unit (1 IQR / 0-1 dummy),1.0216
+NAME_TYPE_SUITE_Children,0.0217,1.0219,+1 scaled unit (1 IQR / 0-1 dummy),1.0219
+WEEKDAY_APPR_PROCESS_START_FRIDAY,0.0226,1.0228,+1 scaled unit (1 IQR / 0-1 dummy),1.0228
+REGION_POPULATION_RELATIVE,0.0241,1.0244,+1 scaled unit (1 IQR / 0-1 dummy),1.0244
+missingindicator_APARTMENTS_AVG,0.0242,1.0245,+1 scaled unit (1 IQR / 0-1 dummy),1.0245
+missingindicator_AMT_REQ_CREDIT_BUREAU_WEEK,0.0353,1.0359,+1 scaled unit (1 IQR / 0-1 dummy),1.0359
+AMT_REQ_CREDIT_BUREAU_DAY,0.0372,1.0379,+1 scaled unit (1 IQR / 0-1 dummy),1.0379
+AMT_REQ_CREDIT_BUREAU_YEAR,0.0416,1.0424,+1 scaled unit (1 IQR / 0-1 dummy),1.0424
+WEEKDAY_APPR_PROCESS_START_TUESDAY,0.0436,1.0446,+1 scaled unit (1 IQR / 0-1 dummy),1.0446
+FLAG_DOCUMENT_8,0.0459,1.047,+1 scaled unit (1 IQR / 0-1 dummy),1.047
+NAME_HOUSING_TYPE_Municipal apartment,0.0465,1.0476,+1 scaled unit (1 IQR / 0-1 dummy),1.0476
+"WALLSMATERIAL_MODE_Stone, brick",0.0515,1.0529,+1 scaled unit (1 IQR / 0-1 dummy),1.0529
+missingindicator_AMT_REQ_CREDIT_BUREAU_DAY,0.0538,1.0552,+1 scaled unit (1 IQR / 0-1 dummy),1.0552
+NAME_INCOME_TYPE_Working,0.059,1.0608,+1 scaled unit (1 IQR / 0-1 dummy),1.0608
+NAME_HOUSING_TYPE_Rented apartment,0.0609,1.0628,+1 scaled unit (1 IQR / 0-1 dummy),1.0628
+NAME_EDUCATION_TYPE_Lower secondary,0.0609,1.0628,+1 scaled unit (1 IQR / 0-1 dummy),1.0628
+DEF_30_CNT_SOCIAL_CIRCLE,0.085,1.0887,+1 scaled unit (1 IQR / 0-1 dummy),1.0887
+LOG_AMT_CREDIT,0.0863,1.0901,+1 scaled unit (1 IQR / 0-1 dummy),1.0901
+AMT_ANNUITY,0.1144,1.1212,+1 scaled unit (1 IQR / 0-1 dummy),1.1212
+OWN_CAR_AGE_ISNA,0.123,1.1308,+1 scaled unit (1 IQR / 0-1 dummy),1.1308
+DEF_60_CNT_SOCIAL_CIRCLE,0.1415,1.152,+1 scaled unit (1 IQR / 0-1 dummy),1.152
+REG_CITY_NOT_LIVE_CITY,0.1436,1.1545,+1 scaled unit (1 IQR / 0-1 dummy),1.1545
+LOG_AMT_INCOME,0.1522,1.1644,+1 scaled unit (1 IQR / 0-1 dummy),1.1644
+FLAG_DOCUMENT_6,0.1741,1.1902,+1 scaled unit (1 IQR / 0-1 dummy),1.1902
+FLAG_WORK_PHONE,0.1876,1.2063,+1 scaled unit (1 IQR / 0-1 dummy),1.2063
+missingindicator_AMT_REQ_CREDIT_BUREAU_YEAR,0.1928,1.2126,+1 scaled unit (1 IQR / 0-1 dummy),1.2126
+FLAG_DOCUMENT_5,0.2124,1.2366,+1 scaled unit (1 IQR / 0-1 dummy),1.2366
+CREDIT_GOODS_RATIO,0.216,1.2411,+1 scaled unit (1 IQR / 0-1 dummy),1.2411
+missingindicator_EXT_SOURCE_1,0.2314,1.2604,+1 scaled unit (1 IQR / 0-1 dummy),1.2604
+REGION_RATING_CLIENT_W_CITY,0.2408,1.2722,+1 scaled unit (1 IQR / 0-1 dummy),1.2722
+FLAG_DOCUMENT_3,0.2644,1.3027,+1 scaled unit (1 IQR / 0-1 dummy),1.3027
+ANNUITY_INCOME_RATIO,0.2895,1.3358,+1 scaled unit (1 IQR / 0-1 dummy),1.3358
+OCCUPATION_TYPE,0.9743,2.6494,+1 percentage-point of encoded default rate,1.0098
+ORGANIZATION_TYPE,2.2885,9.86,+1 percentage-point of encoded default rate,1.0231
